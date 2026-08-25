@@ -1,1 +1,0 @@
-# program7_tbcase_using_r
